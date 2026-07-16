@@ -1,0 +1,53 @@
+/* body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif important!;
+}
+.continer{
+    width: 100%;
+    height: 120px;
+    background-color: #e4d6d6;
+}
+.content-continer{
+    display: flex;
+    justify-content: space-between;
+}
+header nav {
+display: flex;
+list-style: none;
+margin: 0px 80px;
+}
+nav div button{
+ border-radius: 5px;
+ padding: 10px 5px;
+ margin: 25px 10px;
+ font-size: 20px;
+ cursor: pointer;
+}
+.login{
+    color: blue;
+    border: solid 1px blue;
+    background-color: white;
+}
+.login:hover{
+    color: white;
+    background: blue;
+    transition: 0.2s;
+}
+.register{
+    color: green;
+    border: solid 2px rgb(114, 169, 31);
+    background-color: white;
+}
+.register:hover{
+    color: white;
+    background-color: rgb(56, 208, 77);
+     transition: 0.2s;
+}
+.img-header{
+width: 120px;
+height: 120px;
+border-radius: 50%;
+margin-left: 60px;
+}
+.user_info{
+
+} */
